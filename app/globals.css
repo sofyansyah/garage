@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  /* Background */
+  --color-bg: #f5f6f8;
+  --color-surface: #ffffff;
+  --color-surface-2: #f0f2f5;
+
+  /* Border */
+  --color-line: #e2e5ea;
+  --color-line-strong: #cbd1da;
+
+  /* Text */
+  --color-ink: #202631;
+  --color-muted: #737d8c;
+
+  /* Accent */
+  --color-accent: #f5bd27;
+  --color-accent-hover: #dfa817;
+  --color-on-accent: #241b05;
+
+  /* Danger */
+  --color-danger: #dc4444;
+
+  /* Typography */
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-plus-jakarta), sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+
+@layer base {
+  html,
+  body {
+    @apply m-0 bg-bg text-ink font-sans text-[15px] leading-relaxed antialiased;
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  img {
+    @apply block max-w-full;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+}
